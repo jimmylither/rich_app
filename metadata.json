@@ -1,0 +1,6 @@
+{
+  "name": "Certifiably Rich",
+  "description": "Enter your name to generate your custom gold-plated certificate of extreme wealth and elite status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
